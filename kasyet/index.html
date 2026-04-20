@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KASYET — Священные места Кыргызстана</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-ornament">❋</div>
+      <div class="loader-text">KASYET</div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        
+      </a>
+      <nav class="nav-links">
+        <a href="#about">О приложении</a>
+        <a href="#features">Возможности</a>
+        <a href="#places">Места</a>
+        <a href="app.html" class="nav-cta">Открыть демо</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">О приложении</a>
+      <a href="#features">Возможности</a>
+      <a href="#places">Места</a>
+      <a href="app.html" class="nav-cta">Открыть демо</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-pattern"></div>
+      <div class="hero-gradient"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Кыргызстан · Сакральные места</p>
+      <h1 class="hero-title">
+        <span class="hero-title-main">KASYET</span>
+        <span class="hero-title-sub">Касиет</span>
+      </h1>
+      <p class="hero-desc">
+        Единая социальная сеть для открытия, уважительного посещения<br/>
+        и сохранения священных мест Кыргызстана
+      </p>
+      <div class="hero-actions">
+        <a href="app.html" class="btn btn-primary">Открыть демо</a>
+        <a href="#about" class="btn btn-ghost">Узнать больше ↓</a>
+      </div>
+      <div class="hero-phones">
+        <div class="phone phone-left">
+          <div class="phone-screen">
+            <div class="phone-screen-content map-preview">
+              <div class="map-dot" style="top:38%;left:45%"><span>Суулу-Таш</span></div>
+              <div class="map-dot" style="top:55%;left:60%"><span>Мазар Манас</span></div>
+              <div class="map-dot active" style="top:48%;left:35%"><span>Иссык-Куль</span></div>
+              <div class="map-dot" style="top:30%;left:55%"><span>Чон-Кемин</span></div>
+              <div class="map-grid"></div>
+              <div class="map-label">Карта</div>
+            </div>
+          </div>
+        </div>
+        <div class="phone phone-center">
+          <div class="phone-screen">
+            <div class="phone-screen-content feed-preview">
+              <div class="feed-header">
+                <span class="feed-logo">❋ KASYET</span>
+                <span class="feed-icon">🔔</span>
+              </div>
+              <div class="feed-post">
+                <div class="feed-avatar">А</div>
+                <div class="feed-body">
+                  <strong>Zhanyl Bakirova</strong>
+                  <p>Мазар в горах Ала-Тоо — место силы и покоя…</p>
+
+                  <div class="feed-img"></div>
+                  <div class="feed-actions">
+                    <span>🤍 24</span><span>💬 5</span>
+                  </div>
+                </div>
+              </div>
+              <div class="feed-post">
+  <div class="feed-avatar" style="background:#b5815a">М</div>
+  <div class="feed-body">
+    <strong>Марат Садыков</strong>
+    <p>Петроглифы Саймалы-Таш — 10,000 лет истории</p>
+    
+    <div class="feed-actions">
+      <div class="card">
+        <div class="img-holder">
+          <img src="assets/images/burana.jpeg" 
+               alt="Башня Бурана" 
+               style="width:100%; height:100%; object-fit: cover; border-radius: 12px;">
+        </div>
+        <div class="text-content">
+          <p class="category">Исторический объект</p>
+          <h3>Башня Бурана</h3>
+        </div>
+      </div>
+    </div>
+    
+    <div class="feed-actions">
+      <span>🤍 61</span><span>💬 12</span>
+    </div>
+  </div>
+</div>
+                </div>
+              </div>
+              <div class="nav-bar">
+                <span>Аян</span><span>Сапарлаш</span><span>Карта</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="phone phone-right">
+          <div class="phone-screen">
+            <div class="phone-screen-content community-preview">
+              <div class="comm-title">Сапарлаш — поездки</div>
+              <div class="comm-trip">
+                <div class="trip-img"></div>
+                <div class="trip-info">
+                  <strong>Саймалы-Таш</strong>
+                  <p>15 июня · 8 мест</p>
+                  <button>Хочу поехать</button>
+                </div>
+              </div>
+              <div class="comm-trip">
+                <div class="trip-img" style="background:#8faa7a"></div>
+                <div class="trip-info">
+                  <strong>Озеро Сон-Куль</strong>
+                  <p>22 июня · 12 мест</p>
+                  <button>Хочу поехать</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Прокрутите вниз</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-label">О приложении</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">Духовное паломничество<br/><em>в цифровую эпоху</em></h2>
+          <p>KASYET — это не просто карта и не просто социальная сеть. Это живое сообщество людей, которые с уважением открывают, посещают и сохраняют священные места Кыргызстана.</p>
+          <p>Мазары, петроглифы, священные горы и источники — всё это доступно в одном приложении, окружённое историями, легендами и практической помощью от тех, кто уже там побывал.</p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num">200+</span><span class="stat-label">Священных мест</span></div>
+            <div class="stat"><span class="stat-num">7</span><span class="stat-label">Областей Кыргызстана</span></div>
+            <div class="stat"><span class="stat-num">3</span><span class="stat-label">Раздела в приложении</span></div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="ornament-frame">
+            <div class="ornament-inner">
+              <div class="ornament-symbol">ᛜ</div>
+              <p class="ornament-quote">«Каждое место хранит<br/>память народа»</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES / TABS -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-label">Три раздела</div>
+      <h2 class="section-title center">Всё в одном приложении</h2>
+      <div class="tabs">
+        <div class="tab-nav">
+          <button class="tab-btn active" data-tab="ayan">
+            <span class="tab-icon">📖</span>
+            <span>Аян — Лента</span>
+          </button>
+          <button class="tab-btn" data-tab="sherik">
+            <span class="tab-icon">🤝</span>
+            <span>Сапарлаш — Сообщество</span>
+          </button>
+          <button class="tab-btn" data-tab="karta">
+            <span class="tab-icon">🗺</span>
+            <span>Карта</span>
+          </button>
+        </div>
+        <div class="tab-panels">
+          <div class="tab-panel active" id="tab-ayan">
+            <div class="panel-text">
+              <h3>Аян — Лента вдохновения</h3>
+              <p>Главная социальная лента приложения. Здесь пользователи делятся впечатлениями, фотографиями, практическими советами и духовным опытом от посещения священных мест.</p>
+              <ul class="feature-list">
+                <li>Фото и видео с мазаров, петроглифов, священных гор</li>
+                <li>Практические советы и рекомендации</li>
+                <li>Личные истории и духовный опыт</li>
+                <li>Тёплая и уважительная атмосфера</li>
+              </ul>
+            </div>
+            <div class="panel-visual ayan-visual">
+              <div class="mini-feed">
+                <div class="mini-post"><div class="mp-avatar">А</div><div class="mp-content"><strong>Айгуль</strong><p>Мазар Тейит — место, где время останавливается…</p><div class="mp-img bg-earth"></div></div></div>
+                <div class="mini-post"><div class="mp-avatar mp2">К</div><div class="mp-content"><strong>Калыс</strong><p>Саймалы-Таш: 10 000 рисунков на высоте 3500м ✨</p></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-panel" id="tab-sherik">
+            <div class="panel-text">
+              <h3>Сапарлаш — Сообщество путешественников</h3>
+              <p>Раздел для организации совместных поездок. Найдите единомышленников, присоединитесь к группе и отправьтесь к священным местам вместе.</p>
+              <ul class="feature-list">
+                <li>Список предстоящих поездок к священным местам</li>
+                <li>Система матчинга по дате, транспорту и опыту</li>
+                <li>Групповые чаты для планирования деталей</li>
+                <li>Поиск попутчиков по конкретному месту</li>
+              </ul>
+            </div>
+            <div class="panel-visual sherik-visual">
+              <div class="trip-card">
+                <div class="tc-header">Саймалы-Таш</div>
+                <div class="tc-body">
+                  <p>📅 15–17 июня 2025</p>
+                  <p>🚐 Микроавтобус · 8 мест</p>
+                  <p>👥 5 из 8 участников</p>
+                  <div class="tc-avatars">
+                    <span>А</span><span>М</span><span>К</span><span>Б</span><span>Н</span><span class="tc-add">+</span>
+                  </div>
+                  <button class="tc-btn">Хочу поехать</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-panel" id="tab-karta">
+            <div class="panel-text">
+              <h3>Карта — Открытие и отзывы</h3>
+              <p>Интерактивная карта всех священных мест Кыргызстана. Нажмите на любое место — и получите полную информацию: историю, легенды, отзывы, маршруты.</p>
+              <ul class="feature-list">
+                <li>История, легенды и практическая информация</li>
+                <li>Отзывы и фотоотчёты посетителей</li>
+                <li>Статус места: доступность, сезонность, чистота</li>
+                <li>Кнопка «Хочу поехать» ведёт в раздел Шерик</li>
+              </ul>
+            </div>
+          
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLACES GRID -->
+  <section class="places" id="places">
+    <div class="container">
+      <div class="section-label">Священные места</div>
+      <h2 class="section-title center">Открывайте Кыргызстан</h2>
+      <div class="places-grid">
+        <div class="place-card" onclick="window.location='app.html#places'">
+          <div class="place-img petroglyph"></div>
+          <div class="place-info">
+            <span class="place-type">Петроглифы</span>
+            <h3>Саймалы-Таш</h3>
+           
+            <p>Тянь-Шань · 3 500 м над уровнем моря</p>
+          </div>
+        </div>
+        <div class="place-card" onclick="window.location='app.html#places'">
+          <div class="place-img mazar"></div>
+          <div class="place-info">
+            <span class="place-type">Мазар</span>
+            <h3>Манас Ордо</h3>
+            <p>Таласская область · духовный центр</p>
+          </div>
+        </div>
+        <div class="place-card large" onclick="window.location='app.html#places'">
+          <div class="place-img lake"></div>
+          <div class="place-info">
+            <span class="place-type">Священное озеро</span>
+            <h3>Иссык-Куль</h3>
+            <p>Священное море кыргызов · целебные воды</p>
+          </div>
+        </div>
+        <div class="place-card" onclick="window.location='app.html#places'">
+          <div class="place-img tower"></div>
+          <div class="place-info">
+            <span class="place-type">Исторический объект</span>
+            <h3>Башня Бурана</h3>
+            <p>Чуйская область · XI век</p>
+          </div>
+        </div>
+        <div class="place-card" onclick="window.location='app.html#places'">
+          <div class="place-img mountain"></div>
+          <div class="place-info">
+            <span class="place-type">Священная гора</span>
+            <h3>Хан-Тенгри</h3>
+            <p>7 010 м · Повелитель Неба</p>
+          </div>
+        </div>
+      </div>
+      <div class="places-cta">
+        <a href="app.html" class="btn btn-primary">Смотреть все места на карте</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-bg"></div>
+    <div class="container cta-inner">
+      <div class="cta-ornament">❋</div>
+      <h2>Начните своё паломничество</h2>
+      <p>Откройте веб-демо и исследуйте священные места Кыргызстана прямо сейчас</p>
+      <a href="app.html" class="btn btn-gold">Открыть KASYET →</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <span class="logo-icon">᛬</span> KASYET
+      </div>
+      <p class="footer-tagline">Касиет — духовная сила священного места</p>
+      <p class="footer-copy">© 2025 KASYET · Кыргызстан · Создано с уважением к традициям</p>
+    </div>
+  </footer>
+
+
+
+
+  <script src="js/main.js"></script>
+</body>
+</html>

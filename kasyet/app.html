@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KASYET — Демо приложения</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/app.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet"/>
+</head>
+<body class="app-body">
+
+  <!-- TOP BAR -->
+  <header class="app-topbar">
+    <a href="index.html" class="app-back">← Назад</a>
+    <div class="app-logo-sm">❋ KASYET</div>
+    <div class="app-topbar-right">
+      <div class="app-avatar">А</div>
+    </div>
+  </header>
+
+  <!-- APP LAYOUT -->
+  <div class="app-shell">
+
+    <!-- SIDE PANEL (desktop) -->
+    <aside class="app-sidebar">
+      <div class="sidebar-logo">
+        <span class="logo-icon">᛬</span>
+        <span class="logo-text">KASYET</span>
+      </div>
+      <nav class="sidebar-nav">
+        <button class="snav-btn active" data-view="ayan">
+          <span class="snav-icon">📖</span>
+          <span>Аян</span>
+          <small>Лента</small>
+        </button>
+        <button class="snav-btn" data-view="sherik">
+          <span class="snav-icon">🤝</span>
+          <span>Шерик</span>
+          <small>Сообщество</small>
+        </button>
+        <button class="snav-btn" data-view="karta">
+          <span class="snav-icon">🗺</span>
+          <span>Карта</span>
+          <small>Места</small>
+        </button>
+      </nav>
+      <div class="sidebar-user">
+        <div class="su-avatar">А</div>
+        <div>
+          <div class="su-name">Айгуль Бекова</div>
+          <div class="su-meta">7 поездок · 24 места</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="app-main">
+
+      <!-- ===== AYAN VIEW ===== -->
+      <div class="view active" id="view-ayan">
+        <div class="view-header">
+          <h2>Аян — Лента</h2>
+          <button class="view-action-btn" id="newPostBtn">+ Поделиться</button>
+        </div>
+
+        <div class="feed-filters">
+          <button class="ff-btn active">Все</button>
+          <button class="ff-btn">Мазары</button>
+          <button class="ff-btn">Петроглифы</button>
+          <button class="ff-btn">Горы</button>
+          <button class="ff-btn">Озёра</button>
+        </div>
+
+        <div class="posts-list">
+
+          <article class="post-card featured">
+            <div class="post-header">
+              <div class="post-avatar" style="background:#7a5c3e">А</div>
+              <div class="post-meta">
+                <strong>Айгуль Бекова</strong>
+                <span>Мазар Тейит-Ордо · 2 часа назад</span>
+              </div>
+              <div class="post-tag">Мазар</div>
+            </div>
+            <div class="post-img img-mazar"></div>
+            <div class="post-body">
+              <p>Мазар в горах Ала-Тоо — место, где время останавливается. Пришли на рассвете, когда туман ещё не рассеялся. Аромат можжевельника, тишина, только ветер. Сердце наполняется благодарностью. 🙏</p>
+              <div class="post-tips">
+                <div class="tip-item">📍 Как добраться: маршрутка №24 до Ала-Тоо, потом 40 мин пешком</div>
+                <div class="tip-item">⛔ Нельзя: громко разговаривать, фотографировать паломников без разрешения</div>
+                <div class="tip-item">🌄 Лучшее время: рассвет или закат</div>
+              </div>
+            </div>
+            <div class="post-footer">
+              <button class="post-action liked">🤍 47</button>
+              <button class="post-action">💬 12 комментариев</button>
+              <button class="post-action">→ Хочу поехать</button>
+            </div>
+          </article>
+
+          <article class="post-card">
+            <div class="post-header">
+              <div class="post-avatar" style="background:#5a7a4a">М</div>
+              <div class="post-meta">
+                <strong>Марат Садыков</strong>
+                <span>Саймалы-Таш · вчера</span>
+              </div>
+              <div class="post-tag petro">Петроглифы</div>
+            </div>
+            <div class="post-img img-petro"></div>
+            <div class="post-body">
+              <p>Саймалы-Таш — 10 000 петроглифов на высоте 3500м. Каждый рисунок — это голос предков. Смотришь на эти символы и понимаешь: ты часть чего-то огромного, что было до тебя и будет после. 🏔</p>
+            </div>
+            <div class="post-footer">
+              <button class="post-action">🤍 83</button>
+              <button class="post-action">💬 21</button>
+              <button class="post-action">→ Хочу поехать</button>
+            </div>
+          </article>
+
+          <article class="post-card">
+            <div class="post-header">
+              <div class="post-avatar" style="background:#b5815a">Б</div>
+              <div class="post-meta">
+                <strong>Бегим Усубалиева</strong>
+                <span>Озеро Иссык-Куль · 3 дня назад</span>
+              </div>
+              <div class="post-tag lake">Священное озеро</div>
+            </div>
+            <div class="post-img img-lake"></div>
+            <div class="post-body">
+              <p>«Тёплое озеро» — сердце Кыргызстана. Вода такая чистая, что видно дно на глубине 6 метров. Здесь чувствуешь себя маленьким и великим одновременно. Кыргызы говорят — Иссык-Куль никогда не замерзает, потому что хранит тепло людских молитв. 💙</p>
+            </div>
+            <div class="post-footer">
+              <button class="post-action">🤍 124</button>
+              <button class="post-action">💬 38</button>
+              <button class="post-action">→ Хочу поехать</button>
+            </div>
+          </article>
+
+          <article class="post-card">
+            <div class="post-header">
+              <div class="post-avatar" style="background:#3a5a7a">К</div>
+              <div class="post-meta">
+                <strong>Калыс Жумабеков</strong>
+                <span>Манас Ордо · 5 дней назад</span>
+              </div>
+              <div class="post-tag">Мазар</div>
+            </div>
+            <div class="post-body">
+              <p>Комплекс Манас Ордо в Таласской долине. Здесь похоронен великий Манас — эпический герой кыргызского народа. Место пронизано достоинством и историей. Обязательно к посещению для каждого кыргыза. 🏺</p>
+              <div class="post-tips">
+                <div class="tip-item">ℹ️ Статус: открыт для посещения, много туристов в выходные</div>
+                <div class="tip-item">👗 Одевайтесь скромно, мужчинам снимать головные уборы при входе</div>
+              </div>
+            </div>
+            <div class="post-footer">
+              <button class="post-action">🤍 61</button>
+              <button class="post-action">💬 9</button>
+              <button class="post-action">→ Хочу поехать</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- ===== SHERIK VIEW ===== -->
+      <div class="view" id="view-sherik">
+        <div class="view-header">
+          <h2>Шерик — Поездки</h2>
+          <button class="view-action-btn" id="newTripBtn">+ Создать поездку</button>
+        </div>
+
+        <div class="feed-filters">
+          <button class="ff-btn active">Ближайшие</button>
+          <button class="ff-btn">Популярные</button>
+          <button class="ff-btn">Мои поездки</button>
+        </div>
+
+        <div class="trips-list">
+
+          <div class="trip-full-card">
+            <div class="tfc-img img-petro-full"></div>
+            <div class="place-img lake">
+</div>
+            <div class="tfc-body">
+              <div class="tfc-top">
+                <div>
+                  <div class="tfc-type">Петроглифы</div>
+                  <h3>Саймалы-Таш</h3>
+                  <p class="tfc-region">Джалал-Абадская область · 3 500 м</p>
+                </div>
+                <div class="tfc-date-badge">
+                  <span>15–17</span>
+                  <span>июня</span>
+                </div>
+              </div>
+              <div class="tfc-details">
+                <div class="tfc-detail">🚐 Микроавтобус</div>
+                <div class="tfc-detail">👥 5/8 мест занято</div>
+                <div class="tfc-detail">⛰ Средняя сложность</div>
+                <div class="tfc-detail">💰 2 500 сом</div>
+              </div>
+              <div class="tfc-org">
+                <div class="tfc-avatar">М</div>
+                <div>
+                  <span class="tfc-org-label">Организатор</span>
+                  <strong>Марат Садыков</strong>
+                </div>
+              </div>
+              <div class="tfc-participants">
+                <span class="tfc-p">А</span>
+                <span class="tfc-p" style="background:#5a7a4a">М</span>
+                <span class="tfc-p" style="background:#b5815a">К</span>
+                <span class="tfc-p" style="background:#3a5a7a">Б</span>
+                <span class="tfc-p" style="background:#7a5c3e">Н</span>
+                <span class="tfc-add-p">+3 места</span>
+              </div>
+              <div class="tfc-actions">
+                <button class="tfc-btn-join" onclick="joinTrip(this)">Хочу поехать</button>
+                <button class="tfc-btn-chat">💬 Чат группы</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="trip-full-card">
+            <div class="tfc-img img-lake-full"></div>
+            <div class="tfc-body">
+              <div class="tfc-top">
+                <div>
+                  <div class="tfc-type">Священное озеро</div>
+                  <h3>Сон-Куль</h3>
+                  <p class="tfc-region">Нарынская область · 3 016 м</p>
+                </div>
+                <div class="tfc-date-badge">
+                  <span>22–23</span>
+                  <span>июня</span>
+                </div>
+              </div>
+              <div class="tfc-details">
+                <div class="tfc-detail">🚗 Внедорожник</div>
+                <div class="tfc-detail">👥 3/6 мест занято</div>
+                <div class="tfc-detail">⛰ Лёгкая</div>
+                <div class="tfc-detail">💰 3 000 сом</div>
+              </div>
+              <div class="tfc-org">
+                <div class="tfc-avatar" style="background:#5a7a4a">А</div>
+                <div>
+                  <span class="tfc-org-label">Организатор</span>
+                  <strong>Айгуль Бекова</strong>
+                </div>
+              </div>
+              <div class="tfc-participants">
+                <span class="tfc-p" style="background:#5a7a4a">А</span>
+                <span class="tfc-p" style="background:#b5815a">Д</span>
+                <span class="tfc-p" style="background:#3a5a7a">Ж</span>
+                <span class="tfc-add-p">+3 места</span>
+              </div>
+              <div class="tfc-actions">
+                <button class="tfc-btn-join" onclick="joinTrip(this)">Хочу поехать</button>
+                <button class="tfc-btn-chat">💬 Чат группы</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="trip-full-card">
+            <div class="tfc-img img-tower"></div>
+            <div class="tfc-body">
+              <div class="tfc-top">
+                <div>
+                  <div class="tfc-type">Исторический</div>
+                  <h3>Башня Бурана + Балбалы</h3>
+                  <p class="tfc-region">Чуйская область · XI век</p>
+                </div>
+                <div class="tfc-date-badge">
+                  <span>28</span>
+                  <span>июня</span>
+                </div>
+              </div>
+              <div class="tfc-details">
+                <div class="tfc-detail">🚌 Автобус</div>
+                <div class="tfc-detail">👥 8/15 мест</div>
+                <div class="tfc-detail">⛰ Лёгкая</div>
+                <div class="tfc-detail">💰 800 сом</div>
+              </div>
+              <div class="tfc-org">
+                <div class="tfc-avatar" style="background:#3a5a7a">К</div>
+                <div>
+                  <span class="tfc-org-label">Организатор</span>
+                  <strong>Калыс Жумабеков</strong>
+                </div>
+              </div>
+              <div class="tfc-actions">
+                <button class="tfc-btn-join" onclick="joinTrip(this)">Хочу поехать</button>
+                <button class="tfc-btn-chat">💬 Чат группы</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== KARTA VIEW ===== -->
+      <div class="view" id="view-karta">
+        <div class="view-header">
+          <h2>Карта священных мест</h2>
+          <div class="map-search-bar">
+            <input type="text" placeholder="🔍 Поиск места..." class="map-search" id="placeSearch" oninput="filterPlaces(this.value)"/>
+          </div>
+        </div>
+
+        <div class="karta-layout">
+          <!-- Simulated Map -->
+          <div class="interactive-map" id="interactiveMap">
+            <div class="imap-bg"></div>
+            <div class="imap-overlay">
+              <div class="imap-label">Кыргызстан · Интерактивная карта</div>
+            </div>
+            <!-- Place markers -->
+            <div class="imap-marker" style="top:42%;left:58%" data-id="issyk" onclick="openPlaceCard('issyk')">
+              <div class="imap-dot lake-dot"></div>
+              <div class="imap-mlabel">Иссык-Куль</div>
+            </div>
+            <div class="imap-marker" style="top:65%;left:32%" data-id="saimaly" onclick="openPlaceCard('saimaly')">
+              <div class="imap-dot petro-dot"></div>
+              <div class="imap-mlabel">Саймалы-Таш</div>
+            </div>
+            <div class="imap-marker" style="top:38%;left:22%" data-id="manas" onclick="openPlaceCard('manas')">
+              <div class="imap-dot mazar-dot"></div>
+              <div class="imap-mlabel">Манас Ордо</div>
+            </div>
+            <div class="imap-marker" style="top:50%;left:48%" data-id="burana" onclick="openPlaceCard('burana')">
+              <div class="imap-dot hist-dot"></div>
+              <div class="imap-mlabel">Бурана</div>
+            </div>
+            <div class="imap-marker" style="top:75%;left:72%" data-id="khan" onclick="openPlaceCard('khan')">
+              <div class="imap-dot mountain-dot"></div>
+              <div class="imap-mlabel">Хан-Тенгри</div>
+            </div>
+            <div class="imap-marker" style="top:55%;left:60%" data-id="sonkul" onclick="openPlaceCard('sonkul')">
+              <div class="imap-dot lake-dot"></div>
+              <div class="imap-mlabel">Сон-Куль</div>
+            </div>
+            <!-- Map legend -->
+            <div class="map-legend">
+              <div class="ml-item"><div class="ml-dot lake-dot"></div>Озёра</div>
+              <div class="ml-item"><div class="ml-dot petro-dot"></div>Петроглифы</div>
+              <div class="ml-item"><div class="ml-dot mazar-dot"></div>Мазары</div>
+              <div class="ml-item"><div class="ml-dot mountain-dot"></div>Горы</div>
+            </div>
+          </div>
+
+          <!-- Place Cards list -->
+          <div class="places-sidebar">
+            <div class="ps-title">Все места (6)</div>
+            <div class="ps-list" id="placesList">
+
+              <div class="ps-card" data-id="issyk" onclick="openPlaceCard('issyk')">
+                <div class="ps-img" style="background:linear-gradient(135deg,#2a4a6a,#6aaada)"></div>
+                <div class="ps-info">
+                  <span class="ps-type">Священное озеро</span>
+                  <strong>Иссык-Куль</strong>
+                  <p>Иссык-Кульская область</p>
+                  <div class="ps-rating">★★★★★ <span>4.9</span></div>
+                </div>
+              </div>
+
+              <div class="ps-card" data-id="saimaly" onclick="openPlaceCard('saimaly')">
+                <div class="ps-img" style="background:linear-gradient(135deg,#5a3e2b,#c4a070)"></div>
+                <div class="ps-info">
+                  <span class="ps-type">Петроглифы</span>
+                  <strong>Саймалы-Таш</strong>
+                  <p>Джалал-Абадская область</p>
+                  <div class="ps-rating">★★★★★ <span>4.8</span></div>
+                </div>
+              </div>
+
+              <div class="ps-card" data-id="manas" onclick="openPlaceCard('manas')">
+                <div class="ps-img" style="background:linear-gradient(135deg,#3a5a3a,#8ac08a)"></div>
+                <div class="ps-info">
+                  <span class="ps-type">Мазар</span>
+                  <strong>Манас Ордо</strong>
+                  <p>Таласская область</p>
+                  <div class="ps-rating">★★★★☆ <span>4.7</span></div>
+                </div>
+              </div>
+
+              <div class="ps-card" data-id="burana" onclick="openPlaceCard('burana')">
+                <div class="ps-img" style="background:linear-gradient(135deg,#6a4a2a,#c4a080)"></div>
+                <div class="ps-info">
+                  <span class="ps-type">Исторический объект</span>
+                  <strong>Башня Бурана</strong>
+                  <p>Чуйская область</p>
+                  <div class="ps-rating">★★★★☆ <span>4.6</span></div>
+                </div>
+              </div>
+
+              <div class="ps-card" data-id="khan" onclick="openPlaceCard('khan')">
+                <div class="ps-img" style="background:linear-gradient(135deg,#1a2a3a,#7aaaca)"></div>
+                <div class="ps-info">
+                  <span class="ps-type">Священная гора</span>
+                  <strong>Хан-Тенгри</strong>
+                  <p>Иссык-Кульская область</p>
+                  <div class="ps-rating">★★★★★ <span>5.0</span></div>
+                </div>
+              </div>
+
+              <div class="ps-card" data-id="sonkul" onclick="openPlaceCard('sonkul')">
+                <div class="ps-img" style="background:linear-gradient(135deg,#2a4a3a,#6aaa8a)"></div>
+                <div class="ps-info">
+                  <span class="ps-type">Горное озеро</span>
+                  <strong>Сон-Куль</strong>
+                  <p>Нарынская область</p>
+                  <div class="ps-rating">★★★★★ <span>4.9</span></div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- BOTTOM NAV (mobile) -->
+  <nav class="bottom-nav">
+    <button class="bn-btn active" data-view="ayan">
+      <span>📖</span><span>Аян</span>
+    </button>
+    <button class="bn-btn" data-view="sherik">
+      <span>🤝</span><span>Шерик</span>
+    </button>
+    <button class="bn-btn" data-view="karta">
+      <span>🗺</span><span>Карта</span>
+    </button>
+  </nav>
+
+  <!-- PLACE MODAL -->
+  <div class="place-modal-overlay" id="placeModal">
+    <div class="place-modal">
+      <button class="modal-close" onclick="closePlaceCard()">✕</button>
+      <div class="modal-img" id="modalImg"></div>
+      <div class="modal-body">
+        <div class="modal-type" id="modalType"></div>
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <p class="modal-region" id="modalRegion"></p>
+
+        <div class="modal-tabs">
+          <button class="mt-btn active" onclick="switchModalTab('info', this)">История</button>
+          <button class="mt-btn" onclick="switchModalTab('reviews', this)">Отзывы</button>
+          <button class="mt-btn" onclick="switchModalTab('how', this)">Как добраться</button>
+        </div>
+
+        <div class="modal-tab-content" id="mtab-info">
+          <p id="modalDesc" style="color:var(--text-muted);line-height:1.8"></p>
+          <div class="modal-status">
+            <div class="ms-item" id="modalStatus"></div>
+            <div class="ms-item" id="modalSeason"></div>
+          </div>
+        </div>
+        <div class="modal-tab-content hidden" id="mtab-reviews">
+          <div class="modal-reviews" id="modalReviews"></div>
+        </div>
+        <div class="modal-tab-content hidden" id="mtab-how">
+          <p id="modalHow" style="color:var(--text-muted);line-height:1.8"></p>
+        </div>
+
+        <div class="modal-actions">
+          <button class="btn btn-primary" onclick="goToTrip()">→ Хочу поехать</button>
+          <button class="btn-outline" onclick="closePlaceCard()">Закрыть</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NEW POST MODAL -->
+  <div class="modal-overlay" id="newPostModal">
+    <div class="np-modal">
+      <button class="modal-close" onclick="closeModal('newPostModal')">✕</button>
+      <h3>Поделиться впечатлением</h3>
+      <textarea placeholder="Расскажите о своём посещении священного места..." rows="5"></textarea>
+      <select>
+        <option>Выберите место...</option>
+        <option>Иссык-Куль</option>
+        <option>Саймалы-Таш</option>
+        <option>Манас Ордо</option>
+        <option>Башня Бурана</option>
+        <option>Хан-Тенгри</option>
+        <option>Сон-Куль</option>
+      </select>
+      <div class="np-img-upload">
+        <span>📷 Добавить фото</span>
+      </div>
+      <button class="btn btn-primary" onclick="closeModal('newPostModal')">Опубликовать</button>
+    </div>
+  </div>
+
+  <!-- NEW TRIP MODAL -->
+  <div class="modal-overlay" id="newTripModal">
+    <div class="np-modal">
+      <button class="modal-close" onclick="closeModal('newTripModal')">✕</button>
+      <h3>Создать поездку</h3>
+      <input type="text" placeholder="Название поездки..." />
+      <select>
+        <option>Место назначения...</option>
+        <option>Иссык-Куль</option>
+        <option>Саймалы-Таш</option>
+        <option>Манас Ордо</option>
+        <option>Хан-Тенгри</option>
+        <option>Сон-Куль</option>
+      </select>
+      <input type="date" />
+      <select>
+        <option>Транспорт...</option>
+        <option>Микроавтобус</option>
+        <option>Внедорожник</option>
+        <option>Автобус</option>
+        <option>Пешком</option>
+      </select>
+      <input type="number" placeholder="Количество мест..." min="1" max="30" />
+      <button class="btn btn-primary" onclick="closeModal('newTripModal')">Создать поездку</button>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
